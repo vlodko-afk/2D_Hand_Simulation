@@ -1,3 +1,0 @@
-/home/vlodko/c++project/RobotArmIk/build/CMakeFiles/RobotArmIk.dir
-/home/vlodko/c++project/RobotArmIk/build/CMakeFiles/edit_cache.dir
-/home/vlodko/c++project/RobotArmIk/build/CMakeFiles/rebuild_cache.dir
