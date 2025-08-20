@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/home/vlodko/c++project/RobotArmIk/build",
+  "command": "/usr/bin/g++   -g -std=gnu++17 -o CMakeFiles/RobotArmIk.dir/src/Render.cpp.o -c /home/vlodko/c++project/RobotArmIk/src/Render.cpp",
+  "file": "/home/vlodko/c++project/RobotArmIk/src/Render.cpp",
+  "output": "CMakeFiles/RobotArmIk.dir/src/Render.cpp.o"
+},
+{
+  "directory": "/home/vlodko/c++project/RobotArmIk/build",
+  "command": "/usr/bin/g++   -g -std=gnu++17 -o CMakeFiles/RobotArmIk.dir/src/main.cpp.o -c /home/vlodko/c++project/RobotArmIk/src/main.cpp",
+  "file": "/home/vlodko/c++project/RobotArmIk/src/main.cpp",
+  "output": "CMakeFiles/RobotArmIk.dir/src/main.cpp.o"
+}
+]

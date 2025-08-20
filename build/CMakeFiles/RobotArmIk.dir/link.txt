@@ -1,0 +1,1 @@
+/usr/bin/g++ -g CMakeFiles/RobotArmIk.dir/src/Render.cpp.o CMakeFiles/RobotArmIk.dir/src/main.cpp.o -o RobotArmIk  /usr/lib/x86_64-linux-gnu/libsfml-graphics.so.2.6.1 /usr/lib/x86_64-linux-gnu/libsfml-window.so.2.6.1 /usr/lib/x86_64-linux-gnu/libsfml-system.so.2.6.1 
